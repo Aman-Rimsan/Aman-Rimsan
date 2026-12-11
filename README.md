@@ -1,5 +1,19 @@
 # Hi, I'm Amanulla Mohammed Rimsan 👋
 
+📍 Ontario, Canada | 📞 +1 (647) 573-3082
+
+📧 [amanullarimsan12@gmail.com](mailto:amanullarimsan12@gmail.com)
+
+### 🌐 Socials
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/amanulla-rimsan-74271436b/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Aman-Rimsan?tab=repositories)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:amanullarimsan12@gmail.com)
+
+---
+
+## About Me
+
 I'm a fourth-year Computer Science (Honours Co-op) student at Ontario Tech University with interests in software engineering, full-stack development, data analytics, and high-performance computing.
 
 I enjoy building applications, solving complex problems, learning new technologies, and developing efficient, reliable software.
@@ -44,10 +58,3 @@ Currently seeking co-op opportunities in technology and software development.
 - High-Performance Computing
 - Software Testing and Automation
 - Database Systems
-
-## Contact
-
-- **LinkedIn:** [Amanulla Mohammed Rimsan](https://www.linkedin.com/in/amanulla-rimsan-74271436b/)
-- **Email:** [amanullarimsan12@gmail.com](mailto:amanullarimsan12@gmail.com)
-- **Phone:** +1 (647) 573-3082
-- **Location:** Ontario, Canada
