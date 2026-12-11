@@ -36,38 +36,6 @@ Currently seeking co-op opportunities in technology and software development.
 - Agile Development and Version Control
 - Technical Leadership and Team Collaboration
 
-## Featured Projects
-
-### [Note — Full-Stack Music Web Application](https://github.com/Aman-Rimsan/note-music-web-app)
-
-A collaborative Spotify-inspired music application featuring over 10,000 songs, audio playback, playlist management, personalized profiles, fuzzy search, and interactive data visualizations.
-
-**Technologies:** Vue.js, JavaScript, Node.js, Express.js, D3.js, jQuery
-
-### [Stellar Redshift Parallel Analysis](https://github.com/Aman-Rimsan/stellar-redshift-parallel-analysis)
-
-A scientific computing project comparing Sequential, OpenMP, and POSIX Threads implementations to analyze 100,000 astronomical observations. Achieved a 1.73× speedup and a 42.3% reduction in execution time using OpenMP in the recorded benchmark.
-
-**Technologies:** C, OpenMP, POSIX Threads
-
-### [Inventory Management System](https://github.com/Aman-Rimsan/inventory-management-system)
-
-A desktop inventory management application featuring graphical and command-line interfaces, role-based access control, product management, filtering, and persistent storage. Served as Technical Manager within a five-member development team.
-
-**Technologies:** Python, Tkinter, Pytest, UML
-
-### [Banking System & QA Automation](https://github.com/Aman-Rimsan/banking-system-qa-automation)
-
-A banking management system featuring transaction processing, automated regression testing, 32 frontend test scenarios, 11 passing backend unit tests, and daily and weekly batch-processing workflows.
-
-**Technologies:** Python, Bash, unittest
-
-### [Video Game Sales Analysis](https://github.com/Aman-Rimsan/video-game-sales-analysis)
-
-An exploratory data analysis project investigating global video game sales, historical industry trends, regional market preferences, and genre performance through statistical analysis and visualization.
-
-**Technologies:** Python, Pandas, Matplotlib, Seaborn, Jupyter Notebook
-
 ## Areas of Interest
 
 - Software Engineering
